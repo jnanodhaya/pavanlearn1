@@ -1,0 +1,11 @@
+{
+  "orangeHrm": {
+    "name": "Admin",
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "testData": {
+    "name": "Admin",
+    "password": "admin123"
+  }
+}

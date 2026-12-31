@@ -1,5 +1,3 @@
-
-
 // page.getByRole() to locate by explicit and implicit accessibility attributes.
 
 // <h3>Sign up</h3>
